@@ -1,0 +1,9 @@
+name: atlas
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - pyarrow
+  - pandas
+  - jupyter
+prefix: /Users/joaobarbosa/Documents/Atlas/atlas/Applications/envs/atlas
