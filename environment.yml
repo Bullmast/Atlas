@@ -4,6 +4,6 @@ channels:
 dependencies:
   - python=3.12
   - pyarrow
-  - pandas
   - jupyter
-prefix: /Users/joaobarbosa/Documents/Atlas/atlas/Applications/envs/atlas
+  - pandas
+prefix: /Users/joaobarbosa/miniconda3/envs/atlas
