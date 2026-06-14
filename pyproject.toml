@@ -3,7 +3,7 @@ name = "atlas"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.12"
 dependencies = [
     "pandas>=3.0.3",
     "pyarrow>=24.0.0",
@@ -12,9 +12,17 @@ dependencies = [
     "tiktoken>=0.13.0",
 ]
 
-[dependency-groups]
+[project.optional-dependencies]
 dev = [
     "ipython>=9.14.0",
+    "ipykernel>=6.30.0",
     "jupyter>=1.1.1",
     "ruff>=0.15.15",
 ]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["src"]

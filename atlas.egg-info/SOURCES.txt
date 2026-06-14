@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+atlas.egg-info/PKG-INFO
+atlas.egg-info/SOURCES.txt
+atlas.egg-info/dependency_links.txt
+atlas.egg-info/requires.txt
+atlas.egg-info/top_level.txt
+src/__init__.py
+src/chunk.py
+src/ingest.py
+tests/test_ingest.py
